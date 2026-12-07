@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biologia 1º Ano - Citologia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Biologia - 1º Ano do Ensino Médio</h1>
+    <p>Tema: Citologia — A Unidade Fundamental da Vida</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>O que é a Célula?</h2>
+      <p>A célula é a menor unidade estrutural e funcional de todos os seres vivos. De acordo com a Teoria Celular, todo ser vivo é formado por uma ou mais células, e toda célula se origina de outra pré-existente.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tipos de Células</h2>
+      <div class="comparacao">
+        <div class="tipo">
+          <h3>Procariontes</h3>
+          <p>Não possuem núcleo organizado (carioteca). O material genético fica disperso no citoplasma. Exemplo: Bactérias.</p>
+        </div>
+        <div class="tipo">
+          <h3>Eucariontes</h3>
+          <p>Possuem núcleo definido envolvido por membrana e organelas membranosas. Exemplos: Células animais e vegetais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Principais Organelas Celulares</h2>
+      <p>Clique em uma organela abaixo para descobrir sua função:</p>
+      <div class="botoes-organelas">
+        <button onclick="mostrarOrganela('mitocondria')">Mitocôndria</button>
+        <button onclick="mostrarOrganela('ribossomo')">Ribossomo</button>
+        <button onclick="mostrarOrganela('lisossomo')">Lisossomo</button>
+        <button onclick="mostrarOrganela('cloroplasto')">Cloroplasto</button>
+      </div>
+      <div id="info-organela" class="box-info">
+        Selecione uma organela acima para ver os detalhes.
+      </div>
+    </section>
+
+    <section class="card quiz-section">
+      <h2>Teste Rápido</h2>
+      <p>Qual organela é responsável pela respiração celular e produção de energia (ATP)?</p>
+      <button class="btn-quiz" onclick="verificarResposta('ribossomo')">Ribossomo</button>
+      <button class="btn-quiz" onclick="verificarResposta('mitocondria')">Mitocôndria</button>
+      <button class="btn-quiz" onclick="verificarResposta('lisossomo')">Lisossomo</button>
+      <p id="resultado-quiz"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Conteúdo de Biologia - 1º Ano | Desenvolvido para estudos</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
